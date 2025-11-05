@@ -6,6 +6,7 @@ import {ZamaEthereumConfig} from "@fhevm/solidity/config/ZamaConfig.sol";
 
 /// @title ProgressSeal — Privacy-preserving progress tracker using Zama FHEVM
 /// @notice Single-contract implementation following Zama's FHE usage patterns and frontend decryption flow
+/// @dev Uses FHEVM for encrypted score comparison and progress tracking
 contract ProgressSeal is ZamaEthereumConfig {
     /// @dev Encrypted latest score per user
     mapping(address => euint32) private _lastScore;
