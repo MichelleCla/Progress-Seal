@@ -1,5 +1,6 @@
 import type { NextConfig } from "next";
 
+// Environment-based configuration
 const isProd = process.env.NODE_ENV === "production";
 const basePathFromEnv = process.env.BASE_PATH ?? "";
 const computedBasePath = isProd ? basePathFromEnv : "";
