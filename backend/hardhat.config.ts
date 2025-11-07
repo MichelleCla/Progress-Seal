@@ -8,6 +8,7 @@ import type { HardhatUserConfig } from "hardhat/config";
 import { vars } from "hardhat/config";
 import "./tasks/accounts";
 
+// Environment variable configuration
 // Prefer standard environment variables first, then fall back to Hardhat vars, then to a default
 const MNEMONIC: string =
   process.env.MNEMONIC ??

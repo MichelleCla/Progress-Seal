@@ -6,6 +6,8 @@ export const metadata = {
   description: "Secure progress tracking with fully homomorphic encryption on the blockchain",
 };
 
+// Root layout component for the application
+
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en">
