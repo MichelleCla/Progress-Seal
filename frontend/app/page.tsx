@@ -49,6 +49,7 @@ export default function Page() {
         <p style={{ fontSize: '1.1rem', marginTop: '0.5rem', opacity: 0.9 }}>
           Secure Progress Tracking with Fully Homomorphic Encryption
         </p>
+        {/* Status information display */}
         <div className="info-grid">
           <div className="info-item">
             <div className="info-label">Relayer Status</div>
