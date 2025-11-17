@@ -241,6 +241,7 @@ function encodeUint8ArrayToBase64(bytes: Uint8Array): string {
   return btoa(binary);
 }
 
+// Create FHEVM instance with relayer SDK integration
 export const createFhevmInstance = async (parameters: {
   provider: Eip1193Provider | string;
   mockChains?: Record<number, string>;
