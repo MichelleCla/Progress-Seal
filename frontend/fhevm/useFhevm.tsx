@@ -5,6 +5,8 @@ import { BrowserProvider, Eip1193Provider, ethers } from "ethers";
 import { createFhevmInstance } from "./internal/fhevm";
 import type { FhevmInstance } from "./fhevmTypes";
 
+// FHEVM hook for managing encrypted computation instances
+
 export const useFhevm = (parameters?: {
   provider?: Eip1193Provider | string;
   mockChains?: Record<number, string>;
